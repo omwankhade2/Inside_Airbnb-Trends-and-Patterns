@@ -40,6 +40,18 @@ div[data-testid="stMetricValue"] { color:#f4f8ff; }
 .stTabs [aria-selected="true"] { background:#284b6c !important; }
 div[data-testid="stDataFrame"] { border:1px solid #2b4058; border-radius:12px; }
 div[data-testid="stAlert"] { border-radius:12px; }
+/* Sidebar heading and caption */
+section[data-testid="stSidebar"] h2 {
+    color: #ffffff !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+    color: #ffffff !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {
+    color: #ffffff !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
