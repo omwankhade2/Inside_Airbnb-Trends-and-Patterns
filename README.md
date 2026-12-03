@@ -1,7 +1,7 @@
-# Insight_Airbnb-Trends-and-Patterns
+# AIRBNB DATA ANALYSIS
 
-AIRBNB DATA ANALYSIS
-Exploratory Data Analysis of Airbnb Listings in New York City
+## Exploratory Data Analysis of Airbnb Listings in New York City
+
 ## 1. Description
 An exploratory data analysis project designed to understand the New York City Airbnb market. It investigates property distribution, pricing behaviour, room-type preferences, host activity, availability, and guest reviews. The dataset was prepared using Python and transformed into an interactive Streamlit dashboard to present key insights effectively.
 ## 2. Objectives
